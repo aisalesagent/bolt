@@ -1,0 +1,10 @@
+[build]
+dockerfilePath = "Dockerfile"
+dockerBuildTarget = "bolt-ai-production"
+
+[deploy]
+startCommand = "pnpm run dockerstart"
+healthcheckPath = "/"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
