@@ -1,0 +1,2 @@
+[build]
+dockerBuildTarget = "bolt-ai-production"
